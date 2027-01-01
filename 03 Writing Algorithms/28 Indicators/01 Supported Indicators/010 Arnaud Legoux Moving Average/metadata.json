@@ -1,10 +1,10 @@
 {
     "type": "metadata",
     "values": {
-        "description": "Smooth and high sensitive moving Average. This moving average reduce lag of the information but still being smooth to reduce no...",
+        "description": "Smooth and highly sensitive moving Average. This moving average reduces lag of the information while still being smooth to redu...",
         "keywords": "arnaud legoux moving average",
         "og:type": "website",
-        "og:description": "Smooth and high sensitive moving Average. This moving average reduce lag of the information but still being smooth to reduce no...",
+        "og:description": "Smooth and highly sensitive moving Average. This moving average reduces lag of the information while still being smooth to redu...",
         "og:title": "Arnaud Legoux Moving Average - Using Indicators on QuantConnect.com",
         "og:site_name": "Arnaud Legoux Moving Average - Using Indicators on QuantConnect.com",
         "og:image": "https://cdn.quantconnect.com/docs/i/writing-algorithms/indicators/supported-indicators/arnaud-legoux-moving-average.png"
