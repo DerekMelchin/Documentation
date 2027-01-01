@@ -1,10 +1,10 @@
 {
     "type": "metadata",
     "values": {
-        "description": "This indicator represents the traditional Weighted Moving Average indicator. The weight are linearly distributed according to t...",
+        "description": "This indicator represents the traditional Weighted Moving Average indicator. The weights are linearly distributed according to ...",
         "keywords": "linear weighted moving average",
         "og:type": "website",
-        "og:description": "This indicator represents the traditional Weighted Moving Average indicator. The weight are linearly distributed according to t...",
+        "og:description": "This indicator represents the traditional Weighted Moving Average indicator. The weights are linearly distributed according to ...",
         "og:title": "Linear Weighted Moving Average - Using Indicators on QuantConnect.com",
         "og:site_name": "Linear Weighted Moving Average - Using Indicators on QuantConnect.com",
         "og:image": "https://cdn.quantconnect.com/docs/i/writing-algorithms/indicators/supported-indicators/linear-weighted-moving-average.png"

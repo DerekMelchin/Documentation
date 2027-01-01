@@ -1,10 +1,10 @@
 {
     "type": "metadata",
     "values": {
-        "description": "This indicator represents the Relative Strength Index (RSI) developed by K. Welles Wilder. You can optionally specified a diffe...",
+        "description": "This indicator represents the Relative Strength Index (RSI) developed by K. Welles Wilder. You can optionally specify a differe...",
         "keywords": "relative strength index",
         "og:type": "website",
-        "og:description": "This indicator represents the Relative Strength Index (RSI) developed by K. Welles Wilder. You can optionally specified a diffe...",
+        "og:description": "This indicator represents the Relative Strength Index (RSI) developed by K. Welles Wilder. You can optionally specify a differe...",
         "og:title": "Relative Strength Index - Using Indicators on QuantConnect.com",
         "og:site_name": "Relative Strength Index - Using Indicators on QuantConnect.com",
         "og:image": "https://cdn.quantconnect.com/docs/i/writing-algorithms/indicators/supported-indicators/relative-strength-index.png"

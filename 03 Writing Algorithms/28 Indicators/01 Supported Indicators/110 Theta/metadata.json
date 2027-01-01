@@ -1,10 +1,10 @@
 {
     "type": "metadata",
     "values": {
-        "description": "Option Theta indicator that calculate the theta of an option",
+        "description": "Option Theta indicator that calculates the theta of an option",
         "keywords": "theta",
         "og:type": "website",
-        "og:description": "Option Theta indicator that calculate the theta of an option",
+        "og:description": "Option Theta indicator that calculates the theta of an option",
         "og:title": "Theta - Using Indicators on QuantConnect.com",
         "og:site_name": "Theta - Using Indicators on QuantConnect.com",
         "og:image": "https://cdn.quantconnect.com/docs/i/writing-algorithms/indicators/supported-indicators/theta.png"
